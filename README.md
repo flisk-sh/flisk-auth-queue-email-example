@@ -1,6 +1,6 @@
 # Flisk Auth + Queue + Email Example (Vue + Hono + NATS)
 
-**How do you run the parts of your stack that only exist as managed cloud services, like an identity provider, a queue or outbound email, on your laptop?**
+**How do you run an identity provider, a queue and outbound email on your laptop?** These are parts of your stack that usually exist only as managed cloud services.
 
 This example answers that with one small app: sign in, click **Email me a usage report**, and a worker builds a CSV and emails it to you. Each managed service is a normal Flisk resource or container next to your code, and the app talks to an interface, not to a vendor.
 
