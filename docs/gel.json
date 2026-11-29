@@ -8,5 +8,7 @@
     "done-without-green": "block",
     "api-contract": "block",
     "migrations-append-only": "block"
-  }
+  },
+  "status": "active",
+  "owner": "@odykyi"
 }
