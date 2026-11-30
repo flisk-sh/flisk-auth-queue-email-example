@@ -48,7 +48,13 @@
     "grasp": "report",
     "worker-site-hygiene": "report",
     "package-metadata": "report",
-    "wrangler-observability": "report"
+    "wrangler-observability": "report",
+    "html-a11y-basics": "report",
+    "debug-statements": "report",
+    "env-example-parity": "report",
+    "seo-meta": "report",
+    "site-files": "report",
+    "legal-pages": "report"
   },
   "status": "active",
   "owner": "@odykyi"
