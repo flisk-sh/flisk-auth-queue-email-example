@@ -54,7 +54,8 @@
     "env-example-parity": "report",
     "seo-meta": "report",
     "site-files": "report",
-    "legal-pages": "report"
+    "legal-pages": "report",
+    "repeat-fix": "report"
   },
   "status": "active",
   "owner": "@odykyi"
