@@ -111,3 +111,5 @@ The queue code is duplicated in `reports-api` and `report-worker` (and the `even
 ## License
 
 MIT
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and verification.
