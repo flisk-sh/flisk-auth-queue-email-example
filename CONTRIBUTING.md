@@ -2,7 +2,17 @@
 
 ## Set up and verify
 
-Install Bun, Docker, Tilt and the Flisk CLI. Run `bun install --frozen-lockfile`, `bun run flisk:project`, then `bun run flisk:dry-run`. Run `bun run flisk:up` and follow the README sign-in and report email walkthrough. Stop with `flisk down`.
+Install Bun, Docker, Tilt and the Flisk CLI. Run `bun install --frozen-lockfile`, `bun run flisk:project`, then `bun run flisk:dry-run`. Run `bun run flisk:up`, open the web app at http://app.flisk-auth-queue-email-example.localhost/reports/, sign in as `alice` / `alice-pass`, click **Email me a usage report**, and check that Mailpit (http://localhost:8025) holds the email. Tick **Crash the worker on the first attempt** to see the report retry once and still send one email. Stop with `flisk down`.
+
+The root package has no test script, so run the unit tests per service:
+
+```bash
+bun install
+cd services/identity/auth-emulator && bunx vitest run
+cd ../../reports/reports-api && bunx vitest run
+cd ../report-worker && bunx vitest run
+cd ../web && bunx vitest run && bun run build
+```
 
 ## Submit a change
 
