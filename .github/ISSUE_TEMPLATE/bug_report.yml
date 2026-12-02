@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a problem with flisk-auth-queue-email-example
+body:
+  - type: input
+    id: detail-1
+    attributes:
+      label: "Page or URL"
+    validations:
+      required: true
+  - type: input
+    id: detail-2
+    attributes:
+      label: "Steps to reproduce and email flow"
+    validations:
+      required: true
+  - type: input
+    id: detail-3
+    attributes:
+      label: "Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: detail-4
+    attributes:
+      label: "Actual result"
+    validations:
+      required: true
