@@ -55,7 +55,8 @@
     "seo-meta": "report",
     "site-files": "report",
     "legal-pages": "report",
-    "repeat-fix": "report"
+    "repeat-fix": "report",
+    "crawl-trap": "report"
   },
   "status": "active",
   "owner": "@odykyi"
