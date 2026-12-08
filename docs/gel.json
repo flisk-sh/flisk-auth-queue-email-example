@@ -56,7 +56,8 @@
     "site-files": "report",
     "legal-pages": "report",
     "repeat-fix": "report",
-    "crawl-trap": "report"
+    "crawl-trap": "report",
+    "agent-surface": "report"
   },
   "status": "active",
   "owner": "@odykyi"
