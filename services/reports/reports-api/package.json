@@ -20,7 +20,7 @@
 		"@types/bun": "^1.4.2",
 		"@types/node": "^20.0.0",
 		"typescript": "^5.7.2",
-		"vitest": "^1.6.0",
+		"vitest": "^3.2.6",
 		"@biomejs/biome": "^2.5.13",
 		"prisma": "7.5.0"
 	}
