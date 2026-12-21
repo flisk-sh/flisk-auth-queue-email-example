@@ -3,6 +3,11 @@ name: Flisk CI
 
 on:
   pull_request:
+    # a PR that only moves GEL's files runs the GEL guards and nothing here (flisk-sh/gel ADR 0015)
+    paths-ignore:
+      - ".github/workflows/gel*.yml"
+      - ".github/workflows/endowment.yml"
+      - "docs/gel.json"
   push:
     branches: [main]
   schedule:
