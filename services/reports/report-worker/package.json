@@ -1,6 +1,7 @@
 {
 	"name": "@project/report-worker",
 	"version": "0.0.1",
+	"license": "MIT",
 	"type": "module",
 	"scripts": {
 		"dev": "bun run --watch src/index.ts",
