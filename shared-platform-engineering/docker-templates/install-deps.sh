@@ -109,7 +109,7 @@ run_install() {
   set +e
   # Use timeout with explicit concurrency limit
   timeout "$INSTALL_TIMEOUT_SECONDS" \
-    bun install $args \
+    bun install --ignore-scripts $args \
     --concurrent-tasks "$BUN_INSTALL_CONCURRENCY" \
     --concurrent-scripts "$BUN_INSTALL_CONCURRENCY" \
     $BUN_CACHE_FLAG $BUN_VERBOSE_FLAG >"$BUN_INSTALL_LOG" 2>&1
