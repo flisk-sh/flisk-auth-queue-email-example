@@ -13,7 +13,7 @@
       "version": "0.0.1",
       "dependencies": {
         "hono": "^4.0.0",
-        "jose": "^5.9.6",
+        "jose": "^6.3.1",
       },
       "devDependencies": {
         "@biomejs/biome": "^2.5.13",
@@ -45,7 +45,7 @@
       "dependencies": {
         "@prisma/client": "7.5.0",
         "hono": "^4.0.0",
-        "jose": "^5.9.6",
+        "jose": "^6.3.1",
         "nats": "^2.29.0",
       },
       "devDependencies": {
@@ -411,7 +411,7 @@
 
     "jiti": ["jiti@2.7.0", "", { "bin": { "jiti": "lib/jiti-cli.mjs" } }, "sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ=="],
 
-    "jose": ["jose@5.10.0", "", {}, "sha512-s+3Al/p9g32Iq+oqXxkW//7jk2Vig6FF1CFqzVXoTUXt2qz89YWbL+OwS17NFYEvxC35n0FKeGO2LGYSxeM2Gg=="],
+    "jose": ["jose@6.3.1", "", {}, "sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg=="],
 
     "lilconfig": ["lilconfig@2.1.0", "", {}, "sha512-utWOt/GHzuUxnLKxB6dk81RoOeoNeHgbrXiuGk4yyF5qlRz+iIVWu56E2fqGHFrXz0QNUhLB/8nKqvRH66JKGQ=="],
 
