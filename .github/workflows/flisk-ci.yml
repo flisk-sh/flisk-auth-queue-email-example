@@ -47,7 +47,7 @@ jobs:
           for dir in services/*/*/; do
             grep -qs '"vitest"' "$dir/package.json" || continue
             echo "== $dir"
-            (cd "$dir" && bunx vitest run)
+            (cd "$dir" && bun run test --run)
           done
 
   dependency-review:
