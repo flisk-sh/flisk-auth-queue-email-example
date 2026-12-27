@@ -82,7 +82,16 @@
     "docker-pip-binary": "report",
     "workflow-pipe-to-shell": "report",
     "vite-client-types": "report",
-    "shared-files": "report"
+    "shared-files": "report",
+    "stale-lockfile": "report",
+    "said-untested": "report",
+    "browser-tests-run": "report",
+    "crawl-loop": "report",
+    "redundant-npm-install": "report",
+    "file-url-path": "report",
+    "path-outside": "report",
+    "unread-page": "report",
+    "security-txt-expiry": "report"
   },
   "status": "active",
   "owner": "@odykyi"
