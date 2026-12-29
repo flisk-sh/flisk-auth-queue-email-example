@@ -20,6 +20,6 @@
 		"vitest": "^4.1.11",
 		"@biomejs/biome": "^2.5.13",
 		"vite": "^8.4.5",
-		"@vitejs/plugin-vue": "^5.2.4"
+		"@vitejs/plugin-vue": "^6.1.2"
 	}
 }
